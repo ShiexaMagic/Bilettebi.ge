@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>TOBE x biletebi.ge პარტნიორობის პრეზენტაცია</title>
+  <style>
+    :root {
+      --bg: #0d1017;
+      --panel: #141a24;
+      --panel-soft: #1a2230;
+      --text: #f4f7fb;
+      --muted: #9aabbe;
+      --green: #31d372;
+      --blue: #22a7f0;
+      --amber: #f5c518;
+      --pink: #ef6a9a;
+      --line: rgba(255, 255, 255, 0.1);
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(1200px 700px at 8% -10%, rgba(34, 167, 240, 0.22), transparent 55%),
+        radial-gradient(1000px 700px at 95% 0%, rgba(49, 211, 114, 0.18), transparent 60%),
+        linear-gradient(180deg, #0d1017 0%, #0a0d14 100%);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 28px;
+    }
+
+    .wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: grid;
+      gap: 22px;
+    }
+
+    .card {
+      background: linear-gradient(160deg, rgba(255,255,255,0.02), rgba(255,255,255,0));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid rgba(49, 211, 114, 0.35);
+      background: rgba(49, 211, 114, 0.1);
+      color: #b8f4d2;
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      letter-spacing: 0.2px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 4.2vw, 52px);
+      line-height: 1.05;
+      margin-bottom: 12px;
+    }
+
+    .lead {
+      color: var(--muted);
+      max-width: 62ch;
+      margin-bottom: 18px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      background: var(--panel-soft);
+      color: #d8e6f7;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .mini {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+    }
+
+    .mini .label {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+
+    .mini .value {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      padding: 24px;
+    }
+
+    .section {
+      padding: 24px;
+    }
+
+    .section h2 {
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+
+    .section p {
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+
+    pre {
+      margin: 0;
+      overflow-x: auto;
+      background: #0c121c;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      color: #d8f0ff;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .steps {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .step {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .step strong {
+      color: #ffffff;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .kpi {
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 12px;
+    }
+
+    .kpi .k {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .kpi .v {
+      font-size: 24px;
+      font-weight: 800;
+    }
+
+    .chart {
+      margin-top: 16px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 14px;
+    }
+
+    .bars {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      min-height: 180px;
+      align-items: end;
+    }
+
+    .bar-wrap {
+      display: grid;
+      gap: 8px;
+      justify-items: center;
+    }
+
+    .bar {
+      width: 100%;
+      max-width: 90px;
+      border-radius: 10px 10px 4px 4px;
+      background: linear-gradient(180deg, var(--green), #178d48);
+      min-height: 20px;
+      transition: height 0.6s ease;
+    }
+
+    .bar.blue {
+      background: linear-gradient(180deg, var(--blue), #1572a7);
+    }
+
+    .bar-label {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .bar-value {
+      font-size: 12px;
+      color: #d9efdf;
+      font-weight: 600;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .timeline-item {
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      display: grid;
+      gap: 4px;
+    }
+
+    .timeline-item .t {
+      color: #cde8ff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .timeline-item .d {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 14px;
+      align-items: start;
+    }
+
+    .shot {
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      overflow: hidden;
+      display: flex;
+      align-items: stretch;
+    }
+
+    .shot img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+    }
+
+    .shot.placeholder {
+      height: 150px;
+      background: linear-gradient(160deg, rgba(239,106,154,0.08), rgba(34,167,240,0.08));
+      display: grid;
+      place-items: center;
+      color: #d3ddee;
+      font-size: 13px;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .footer {
+      padding: 18px 24px;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--line);
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    .note {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #ffd7a7;
+    }
+
+    .example-label {
+      font-size: 12px;
+      color: #7f95ab;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    .live-preview {
+      margin-top: 14px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #10141d;
+      padding: 14px;
+    }
+
+    .preview-head {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .preview-head input {
+      flex: 1;
+      min-width: 220px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      background: #0b111a;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .preview-head button {
+      border: 0;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-weight: 700;
+      background: var(--green);
+      color: #0f141d;
+      cursor: pointer;
+    }
+
+    .codegen-box {
+      margin-top: 10px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: #10141d;
+      padding: 16px;
+    }
+
+    .codegen-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .codegen-row input {
+      flex: 1;
+      min-width: 220px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      background: #0b111a;
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    .codegen-row button, .copy-btn {
+      border: 0;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-weight: 700;
+      background: var(--green);
+      color: #0f141d;
+      cursor: pointer;
+      white-space: nowrap;
+      font-size: 13px;
+    }
+
+    .copy-btn {
+      background: var(--panel-soft);
+      color: var(--text);
+      border: 1px solid var(--line);
+      align-self: flex-start;
+    }
+
+    .copy-btn.copied {
+      background: var(--green);
+      color: #0f141d;
+    }
+
+    .codegen-copy-wrap {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .codegen-pre {
+      flex: 1;
+      margin: 0;
+      overflow-x: auto;
+      background: #0c121c;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px;
+      color: #d8f0ff;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .uuid-status {
+      font-size: 12px;
+      min-height: 16px;
+      color: var(--green);
+    }
+
+    .uuid-status.error {
+      color: #f07b7b;
+    }
+
+    .differentiator {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: linear-gradient(135deg, rgba(49,211,114,0.10), rgba(34,167,240,0.07));
+      border: 1px solid rgba(49,211,114,0.35);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 18px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: #d4eee2;
+    }
+
+    .differentiator strong {
+      color: #ffffff;
+      font-size: 15px;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .differentiator em {
+      color: var(--green);
+      font-style: normal;
+      font-weight: 700;
+    }
+
+    .diff-icon {
+      font-size: 28px;
+      line-height: 1;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .preview-stage {
+      background: #17171c;
+      border: 1px solid rgba(49, 211, 114, 0.18);
+      border-radius: 12px;
+      padding: 14px;
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+      min-height: 64px;
+    }
+
+    .preview-caption {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 980px) {
+      .hero,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .shot-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card hero">
+      <div>
+        <div class="badge">TOBE x biletebi.ge</div>
+        <h1>პარტნიორობის შეთავაზება + განხორციელების გზამკვლევი</h1>
+        <p class="lead">
+          ეს დამოუკიდებელი პრეზენტაცია აჩვენებს, როგორ შეუძლია biletebi.ge-ს TOBE რეიტინგის ვიჯეტის ჩასმა,
+          Instagram Reels კოლაბორაციის გააქტიურება მაყურებლის ცოცხალი რეაქციებით და შედეგების გაზომვა
+          ერთთვიანი მეტრიკებით.
+        </p>
+
+        <div class="differentiator">
+          <span class="diff-icon">🎭</span>
+          <div>
+            <strong>ჩვენი აუდიტორია: 100% ბილეთის მყიდველი</strong><br />
+            კინო-სტრიმინგ პლატფორმებზე მომხმარებელი შეიძლება კონტენტს ყურადღებით ათვალიერებდეს, მაგრამ არასდროს ყიდულობდეს ბილეთს. TOBE-ზე ეს შეუძლებელია. სპექტაკლის ნახვა ბილეთის გარეშე ფიზიკურად არ არსებობს. შესაბამისად, ყველა ჩვენი რეგისტრირებული მომხმარებელი, ვინც გვერდს ეწვევა და ურთიერთქმედებს კონტენტთან, <em>უკვე ბილეთის მყიდველია</em>. ეს არის ყველაზე ტარგეტირებული, მაღალი ინტენსიის აუდიტორია, რომელიც biletebi.ge-ს შეუძლია ჩართოს.
+          </div>
+        </div>
+
+        <div class="pill-row">
+          <span class="pill">ვიჯეტის ინტეგრაცია</span>
+          <span class="pill">Instagram Reels</span>
+          <span class="pill">30-წამიანი ვიდეო-მიმოხილვები</span>
+          <span class="pill">მიმოხილვების სქრინშოთები</span>
+          <span class="pill">1 თვის KPI</span>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="mini">
+          <div class="label">აქტიური მომხმარებლები (30 დღე — პიკი)</div>
+          <div class="value" id="heroUsers">0</div>
+        </div>
+        <div class="mini">
+          <div class="label">სესიები სულ (28 დღე)</div>
+          <div class="value" id="heroClicks">0</div>
+        </div>
+        <div class="mini">
+          <div class="label">ახალი მომხმარებლები (28 დღე)</div>
+          <div class="value" id="heroReels">0</div>
+        </div>
+        <div class="mini">
+          <div class="label">საშუალო ჩართულობის დრო</div>
+          <div class="value" id="heroReviewLen">0</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card grid-2">
+      <div>
+        <h2>ვიჯეტის კოდის გენერატორი</h2>
+        <p>
+          ჩასვით TOBE-ს სპექტაკლის ბმული — კოდი ავტომატურად გენერირდება და მზად იქნება დასაკოპირებლად.
+        </p>
+
+        <div class="codegen-box">
+          <div class="example-label">ნაბიჯი 1 — ჩასვით TOBE ბმული</div>
+          <div class="codegen-row">
+            <input id="tobeUrlInput" type="text"
+              placeholder="https://tobe.one/productions/spektaklis-saxeli"
+              value="https://tobe.one/productions/berserkeby-misia-erthi-mithi-gakhseneba-7d01d427" />
+            <button id="generateBtn" type="button">გენერირება</button>
+          </div>
+          <div id="uuidStatus" class="uuid-status"></div>
+
+          <div class="example-label" style="margin-top:14px;">ნაბიჯი 2 — კოდი სპექტაკლის ბარათში</div>
+          <div class="codegen-copy-wrap">
+            <pre id="generatedCode" class="codegen-pre">&lt;div class="tobe-rating"
+     data-production-id="7d01d427-c609-4dae-9121-27876b78c004"
+     data-theme="biletebi"
+     data-size="default"&gt;&lt;/div&gt;</pre>
+            <button id="copySnippetBtn" class="copy-btn" type="button">კოპირება</button>
+          </div>
+
+          <div class="example-label" style="margin-top:14px;">ნაბიჯი 3 — სკრიპტი გვერდზე ერთხელ (layout/footer)</div>
+          <div class="codegen-copy-wrap">
+            <pre class="codegen-pre">&lt;script src="https://tobe-embed.visconnti21.workers.dev/widget.js" async&gt;&lt;/script&gt;</pre>
+            <button id="copyScriptBtn" class="copy-btn" type="button">კოპირება</button>
+          </div>
+        </div>
+
+        <div class="live-preview" style="margin-top:14px;">
+          <div class="example-label">ცოცხალი პრევიუ (biletebi თემა)</div>
+          <div class="preview-stage" id="livePreview"></div>
+          <p class="preview-caption">სამი ზომა: small · default · large</p>
+        </div>
+      </div>
+      <div>
+        <h2>ვიჯეტის ღირებულება biletebi.ge-სთვის</h2>
+        <p>
+          სოციალური მტკიცებულება ბილეთის შეძენის წერტილთან ზრდის ნდობას და ზრდის გადასვლებს სრულ მიმოხილვებზე.
+          TOBE ამატებს საზოგადოების აზრს, ხოლო biletebi.ge ინარჩუნებს გაყიდვის მთავარ flow-ს.
+        </p>
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="k">მოსალოდნელი CTR ზრდა</div>
+            <div class="v">+12%</div>
+          </div>
+          <div class="kpi">
+            <div class="k">გადაწყვეტის საშუალო დრო</div>
+            <div class="v">-18%</div>
+          </div>
+          <div class="kpi">
+            <div class="k">სოციალური მტკიცებულების დაფარვა</div>
+            <div class="v">100%</div>
+          </div>
+          <div class="kpi">
+            <div class="k">აუდიტორიის თანხვედრა</div>
+            <div class="v">მაღალი</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card grid-2">
+      <div class="section">
+        <h2>Instagram კოლაბორაციის გეგმა</h2>
+        <p>
+          ერთობლივი TOBE x biletebi.ge Reels თეატრიდან გამოსვლის წერტილებში: მაყურებლის ცოცხალი ემოცია native short-form ფორმატში.
+        </p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="t">1. გამოსასვლელი კუთხე ჩაწერისთვის</div>
+            <div class="d">ყოველი სპექტაკლის შემდეგ სტუმრებს ვიწვევთ სწრაფ ვიდეო ჩაწერაზე ბრენდირებულ ფონთან.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="t">2. 30-წამიანი live მიმოხილვა</div>
+            <div class="d">კითხვები: რა დაგამახსოვრდათ ყველაზე მეტად? გაუწევდით რეკომენდაციას? საყვარელი შემსრულებელი/მომენტი?</div>
+          </div>
+          <div class="timeline-item">
+            <div class="t">3. Reel მონტაჟი + ერთობლივი გამოქვეყნება</div>
+            <div class="d">გამოქვეყნება ორივე ანგარიშიდან, venue + production ტეგებით, TOBE-ს CTA-თი და biletebi-ს ბილეთის ბმულით.</div>
+          </div>
+          <div class="timeline-item">
+            <div class="t">4. კვირის საუკეთესო რეაქციები</div>
+            <div class="d">ყველაზე ძლიერი მაყურებლის ფრაგმენტები ერთდება კვირის შემაჯამებელ Reel-ში მეტი reach-ისთვის.</div>
+          </div>
+        </div>
+      </div>
+      <div class="section">
+        <h2>მიმოხილვის სქრინშოთების სტრატეგია</h2>
+        <p>
+          შერჩეული ხარისხიანი TOBE მიმოხილვები გარდაიქმნება ვიზუალურ ბარათებად stories-ისთვის, feed carousel-ებისთვის და Reel overlay-ებისთვის.
+        </p>
+        <div class="shot-grid">
+          <div class="shot"><img src="review-eb270260-fedb-4408-8a39-b2d889a9d13c.png" alt="მიმოხილვა — იატაქქვეშეთის ადამიანი" /></div>
+          <div class="shot"><img src="review-76bea8c0-8acb-4d21-b2a1-32f7836ac8cf.png" alt="მიმოხილვა — ბერსერკები" /></div>
+          <div class="shot"><img src="review-3.png" alt="მიმოხილვა — პათეტიკური მონოლოგები" /></div>
+        </div>
+        <p class="note">
+          სქრინშოთები: რეალური TOBE მიმოხილვები — Tea Benidze, სალომე ჩიტიშვილი &amp; ketrevan.
+        </p>
+      </div>
+    </section>
+
+    <section class="card section">
+      <h2>1 თვის შედეგების მიმოხილვა</h2>
+      <p>
+        Google Analytics 4 · TOBE.one · 6 აპრილი – 3 მაისი 2026
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi"><div class="k">აქტიური მომხმარ. (30 დღე)</div><div class="v" id="kpiUsers">0</div></div>
+        <div class="kpi"><div class="k">სესიები სულ</div><div class="v" id="kpiClicks">0</div></div>
+        <div class="kpi"><div class="k">ახალი მომხმარებლები</div><div class="v" id="kpiReviews">0</div></div>
+        <div class="kpi"><div class="k">საქართველოდან მომხმარ.</div><div class="v">505</div></div>
+      </div>
+
+      <div class="chart">
+        <h3 style="margin: 0 0 12px; font-size: 18px;">კვირეული დინამიკა (მომხმ. vs სესიები) · GA4 · 6 აპრ–3 მაი 2026</h3>
+        <div class="bars" id="bars"></div>
+      </div>
+    </section>
+
+    <section class="card footer">
+      პარტნიორობის შეხვედრისთვის მომზადებული პრეზენტაცია. მონაცემების წყარო: Google Analytics 4 (TOBE.one · 6 აპრ – 3 მაი 2026). დამოუკიდებელი ფაილი ოფლაინ ან ბრაუზერში პირდაპირი დემოსთვის.
+    </section>
+  </main>
+
+  <script>
+    // მონაცემები: Google Analytics 4 · 6 აპრ – 3 მაი 2026
+    const METRICS = {
+      users: 1373,      // peak 30-day active users (Apr 25)
+      clicks: 1438,     // total sessions
+      newUsers: 656,    // new registrations in period
+      avgEngageSec: 217, // avg engagement time per active user (sec)
+      reviewsAdded: 656, // new users (proxy)
+      instagramReach: 48700,
+      weekly: [
+        { label: 'კვირა 1', users: 117, clicks: 257 },
+        { label: 'კვირა 2', users: 339, clicks: 509 },
+        { label: 'კვირა 3', users: 304, clicks: 456 },
+        { label: 'კვირა 4', users: 198, clicks: 297 }
+      ]
+    };
+
+    const nf = new Intl.NumberFormat('ka-GE');
+
+    function setText(id, value) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = value;
+    }
+
+    function fmtTime(sec) {
+      const m = Math.floor(sec / 60), s = sec % 60;
+      return m + 'წთ ' + s + 'წმ';
+    }
+
+    setText('heroUsers', nf.format(METRICS.users));
+    setText('heroClicks', nf.format(METRICS.clicks));
+    setText('heroReels', nf.format(METRICS.newUsers));
+    setText('heroReviewLen', fmtTime(METRICS.avgEngageSec));
+
+    setText('kpiUsers', nf.format(METRICS.users));
+    setText('kpiClicks', nf.format(METRICS.clicks));
+    setText('kpiReviews', nf.format(METRICS.newUsers));
+    setText('kpiReach', nf.format(METRICS.instagramReach));
+
+    const bars = document.getElementById('bars');
+    const max = Math.max(...METRICS.weekly.map(w => Math.max(w.users, w.clicks)));
+    METRICS.weekly.forEach((w) => {
+      const wrap = document.createElement('div');
+      wrap.className = 'bar-wrap';
+
+      const userBar = document.createElement('div');
+      userBar.className = 'bar';
+      userBar.style.height = (w.users / max) * 150 + 'px';
+
+      const clickBar = document.createElement('div');
+      clickBar.className = 'bar blue';
+      clickBar.style.height = (w.clicks / max) * 150 + 'px';
+
+      const value = document.createElement('div');
+      value.className = 'bar-value';
+      value.textContent = nf.format(w.users) + ' / ' + nf.format(w.clicks);
+
+      const lbl = document.createElement('div');
+      lbl.className = 'bar-label';
+      lbl.textContent = w.label;
+
+      wrap.appendChild(userBar);
+      wrap.appendChild(clickBar);
+      wrap.appendChild(value);
+      wrap.appendChild(lbl);
+      bars.appendChild(wrap);
+    });
+    
+    function renderLivePreview(uuid) {
+      const stage = document.getElementById('livePreview');
+      if (!uuid || !stage) return;
+
+      const sizes = ['small', 'default', 'large'];
+      stage.innerHTML = sizes
+        .map((size) => '<div class="tobe-rating" data-production-id="' + uuid + '" data-theme="biletebi" data-size="' + size + '"></div>')
+        .join('');
+
+      const old = document.getElementById('liveWidgetScript');
+      if (old) old.remove();
+
+      const script = document.createElement('script');
+      script.id = 'liveWidgetScript';
+      script.src = 'https://tobe-embed.visconnti21.workers.dev/widget.js?ts=' + Date.now();
+      script.async = true;
+      document.body.appendChild(script);
+    }
+
+    // Extract UUID from a TOBE URL or bare UUID string
+    function extractUUID(input) {
+      const uuidRe = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i;
+      const m = input.match(uuidRe);
+      return m ? m[0] : null;
+    }
+
+    function updateCodeBlock(uuid) {
+      const el = document.getElementById('generatedCode');
+      if (!el) return;
+      el.textContent =
+        '<div class="tobe-rating"\n' +
+        '     data-production-id="' + uuid + '"\n' +
+        '     data-theme="biletebi"\n' +
+        '     data-size="default"></div>';
+    }
+
+    function generate() {
+      const raw = document.getElementById('tobeUrlInput').value.trim();
+      const status = document.getElementById('uuidStatus');
+      const uuid = extractUUID(raw);
+
+      if (!uuid) {
+        status.textContent = 'ვერ მოიძებნა UUID — ჩასვით სრული TOBE ბმული';
+        status.className = 'uuid-status error';
+        return;
+      }
+
+      status.textContent = 'UUID: ' + uuid;
+      status.className = 'uuid-status';
+      updateCodeBlock(uuid);
+      renderLivePreview(uuid);
+    }
+
+    function makeCopyBtn(btnId, getText) {
+      const btn = document.getElementById(btnId);
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        navigator.clipboard.writeText(getText()).then(function () {
+          btn.textContent = 'დაკოპირდა ✓';
+          btn.classList.add('copied');
+          setTimeout(function () {
+            btn.textContent = 'კოპირება';
+            btn.classList.remove('copied');
+          }, 2000);
+        });
+      });
+    }
+
+    document.getElementById('generateBtn').addEventListener('click', generate);
+    document.getElementById('tobeUrlInput').addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') generate();
+    });
+
+    makeCopyBtn('copySnippetBtn', function () {
+      return document.getElementById('generatedCode').textContent;
+    });
+    makeCopyBtn('copyScriptBtn', function () {
+      return '<script src="https://tobe-embed.visconnti21.workers.dev/widget.js" async><\/script>';
+    });
+
+    // Auto-run on load with the default value
+    window.addEventListener('load', generate);
+  </script>
+</body>
+</html>
